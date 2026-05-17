@@ -1,0 +1,2 @@
+total_requests,availability_percent,error_rate_percent,latency_p50_s,latency_p95_s,latency_p99_s,cache_hit_rate_percent,fallback_success_rate_percent,circuit_open_count,estimated_cost_saved_usd
+14,100.0,50.0,0.31638848781585693,0.501839017868042,0.5018841457366944,14.285714285714285,100.0,1,0.01

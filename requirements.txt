@@ -1,0 +1,5 @@
+pybreaker
+cachetools
+requests
+numpy
+tenacity

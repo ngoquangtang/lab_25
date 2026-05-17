@@ -1,0 +1,12 @@
+{
+    "total_requests": 14,
+    "availability_percent": 100.0,
+    "error_rate_percent": 50.0,
+    "latency_p50_s": 0.31638848781585693,
+    "latency_p95_s": 0.501839017868042,
+    "latency_p99_s": 0.5018841457366944,
+    "cache_hit_rate_percent": 14.285714285714285,
+    "fallback_success_rate_percent": 100.0,
+    "circuit_open_count": 1,
+    "estimated_cost_saved_usd": 0.01
+}
